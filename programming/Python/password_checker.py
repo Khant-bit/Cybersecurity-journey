@@ -17,13 +17,8 @@
 #- String methods.
 import getpass
 password = getpass.getpass("Enter your password:")
-max_attempts =5
-attempts =0 
-
 special_characters = "?!@#$%^&*_+|:?><,./;\ "
-attempts +=1
-while attempts < max_attempts:
- while True:
+while True:
     if len(password) < 8:
         print(f"Your password should have at least 8 characters")
     if not any(char.isupper() for char in password):

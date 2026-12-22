@@ -19,4 +19,6 @@ def parse_value(val):
 
 raw_input = input("Enter the values and let them be separated by a space:").split()
 clean_data = [parse_value(val) for val in raw_input]
+# • Wrapping int() and float() in try/except ValueError blocks prevents your program from crashing if a user accidentally types letters where a number is expected.
+
        
